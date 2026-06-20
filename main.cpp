@@ -1,10 +1,11 @@
+// the snake game
 #include <SFML/Graphics.hpp>
 #include <vector>
 #include <ctime>
 #include <string>
 
 using namespace std;
-
+ 
 enum GameState { START, PLAYING, PAUSED, GAME_OVER };
 
 int main() {
